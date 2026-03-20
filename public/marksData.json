@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Student 1",
+    "marks": {
+      "physics": 75,
+      "chemistry": 100,
+      "math": 85
+    }
+  },
+  {
+    "id": 2,
+    "name": "Student 2",
+    "marks": {
+      "physics": 30,
+      "chemistry": 65,
+      "math": 50
+    }
+  },
+  {
+    "id": 3,
+    "name": "Student 3",
+    "marks": {
+      "physics": 58,
+      "chemistry": 63,
+      "math": 32
+    }
+  }
+  
+]
