@@ -24,7 +24,7 @@ const StudentsOption = ({marksPromise}) => {
 
     return (
         <div className='container mx-auto mt-15 '>
-            <h1 className='text-3xl  font-bold mb-10'>Students Result</h1>
+            <h1 className='text-3xl  font-bold md:mb-10 sm:text-center md:text-left '>Students Result</h1>
             <div className='mx-auto grid md:grid-cols-2 lg:grid-cols-3 justify-items-center gap-5'>
                 {
                     StudentData.map(student => <Cards key={student.id} student={student}></Cards>)
@@ -33,7 +33,7 @@ const StudentsOption = ({marksPromise}) => {
 
             <div>
                 <h1 className=' mt-10 mb-10 text-3xl  font-bold'>Result Analysis</h1>
-                <div className='grid justify-items-center'>
+                <div className='grid justify-items-center '>
                     {
                         <ResultChart StudentData={StudentData}></ResultChart>
                     }

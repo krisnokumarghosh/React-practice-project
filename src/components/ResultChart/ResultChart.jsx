@@ -1,12 +1,12 @@
 import React from 'react';
 
-import { CartesianGrid, Line, LineChart, Tooltip, XAxis, YAxis } from 'recharts';
+import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 
 const ResultChart = ({StudentData}) => {
     return (
-       <LineChart 
-        width={500} height={400} data={StudentData}
-       >
+        <div style={{ width: '100%', height: 300 }}>
+        <ResponsiveContainer width="100%" height="100%">
+       <LineChart  data={StudentData} >
          {/* <CartesianGrid stroke="#aaa" strokeDasharray="5 5" /> */}
         <XAxis dataKey="name"></XAxis>
         <YAxis></YAxis>
@@ -15,6 +15,8 @@ const ResultChart = ({StudentData}) => {
        <Line type="monotone" dataKey="chemistry" stroke='purple' name='Chemistry'></Line>
        <Tooltip></Tooltip>
        </LineChart>
+        </ResponsiveContainer>
+        </div>
     );
 };
 
